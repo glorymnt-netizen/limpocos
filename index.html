@@ -162,45 +162,19 @@ header .btn{padding:10px 18px;font-size:15px}
 .lb .x{position:absolute;top:calc(16px + env(safe-area-inset-top,0px));right:16px;width:46px;height:46px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font:400 26px/1 Lexend,sans-serif;cursor:pointer}
 .lb .nv{position:absolute;top:50%;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.12);color:#fff;font:500 22px Lexend,sans-serif;cursor:pointer}
 .lb .pv{left:12px}.lb .nx{right:12px}
-/* trucks */
-.trucks{background:linear-gradient(180deg,#e6f3fb 0%,#fff 100%)}
-.tr-head{display:flex;flex-wrap:wrap;gap:16px 40px;justify-content:space-between;align-items:end;margin-bottom:28px}
-.tr-head h2{margin:0;max-width:16ch}
-.tr-head p{margin:8px 0 0;color:var(--mute);max-width:46ch}
-.tabs{display:flex;flex-wrap:wrap;gap:8px}
-.tab{border:1.5px solid var(--line);background:#fff;border-radius:999px;padding:11px 18px;font:600 15px Lexend,sans-serif;color:var(--navy);cursor:pointer;transition:background .3s,color .3s,transform .3s}
-.tab:hover{transform:translateY(-2px)}
-.tab.on{background:var(--grad);color:#fff;border-color:transparent}
-.tr-grid{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:22px;align-items:start}
-.stage{position:relative;aspect-ratio:4/3;border-radius:24px;overflow:hidden;background:#0c2c55;perspective:1100px;touch-action:pan-y;cursor:grab;user-select:none;-webkit-user-select:none;box-shadow:0 34px 60px -38px rgba(12,44,85,.7)}
-.stage.grab{cursor:grabbing}
-.tilt{position:absolute;inset:0;transform-style:preserve-3d;transition:opacity .45s,filter .45s}
-.tilt.out{opacity:0;filter:blur(8px)}
-.ph{position:absolute;left:0;top:0;width:100%;height:100%;transform-origin:0 0;will-change:transform}
-.ph img{width:100%;height:100%;object-fit:cover;display:block;pointer-events:none}
-.stage::after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse at center,transparent 55%,rgba(7,31,63,.45) 100%)}
-.hsp{position:absolute;width:34px;height:34px;margin:-17px 0 0 -17px;border-radius:50%;border:3px solid #fff;background:var(--cyan);box-shadow:0 4px 14px rgba(0,0,0,.45);cursor:pointer;padding:0;transform:scale(var(--k,1));transition:background .3s;display:grid;place-items:center;color:#fff;font:700 14px Lexend,sans-serif}
-.hsp::before{content:"";position:absolute;inset:-3px;border-radius:50%;border:3px solid #fff;animation:pulse 1.8s ease-out infinite}
-.hsp.on{background:var(--blue)}
-@keyframes pulse{from{transform:scale(1);opacity:.9}to{transform:scale(2.1);opacity:0}}
-.hint{position:absolute;left:14px;top:14px;z-index:3;background:rgba(255,255,255,.92);border-radius:999px;padding:7px 14px;font:500 13px Lexend,sans-serif;color:var(--navy);display:flex;align-items:center;gap:8px;pointer-events:none;transition:opacity .4s}
-.hint svg{width:18px;height:18px;fill:none;stroke:var(--blue);stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
-.reset{position:absolute;right:14px;bottom:14px;z-index:3;border:0;border-radius:999px;padding:10px 16px;background:rgba(7,31,63,.82);color:#fff;font:600 14px Lexend,sans-serif;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s}
-.reset.on{opacity:1;pointer-events:auto}
-.tip{position:absolute;z-index:4;pointer-events:none;background:var(--deep);color:#fff;font:600 13px Lexend,sans-serif;padding:6px 10px;border-radius:8px;white-space:nowrap;opacity:0;transform:translate(-50%,-160%);transition:opacity .2s}
-.tip.on{opacity:1}
-.panel{background:#fff;border:1px solid var(--line);border-radius:24px;overflow:hidden;box-shadow:0 30px 60px -44px rgba(12,44,85,.6)}
-.pb{padding:24px}
-.pb small{font-size:13px;color:var(--mute)}
-.pb h3{font-size:22px;font-weight:600;color:var(--deep);margin:2px 0 14px}
-.plist{list-style:none;margin:0 0 16px;padding:0;display:grid;gap:8px}
-.plist button{all:unset;box-sizing:border-box;width:100%;display:flex;align-items:center;gap:12px;padding:10px 12px;border-radius:12px;background:var(--soft);cursor:pointer;font:500 15px Lexend,sans-serif;color:var(--navy);transition:background .25s,color .25s}
-.plist button:hover{background:#e1effa}
-.plist button i{font-style:normal;width:26px;height:26px;border-radius:50%;flex:none;display:grid;place-items:center;background:#fff;color:var(--blue);font:700 13px Lexend,sans-serif}
-.plist button.on{background:var(--blue);color:#fff}
-.pinfo{border-left:3px solid var(--cyan);padding-left:14px;min-height:92px}
-.pinfo b{display:block;font:600 17px Lexend,sans-serif;color:var(--deep);margin-bottom:4px}
-.pinfo p{margin:0;color:#34405a;font-size:16px;line-height:1.5}
+/* trabalhos em vídeo */
+.works{background:linear-gradient(180deg,#e6f3fb 0%,#fff 100%)}
+.vids{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px}
+.vid{position:relative;margin:0;aspect-ratio:9/16;border-radius:20px;overflow:hidden;background:var(--deep);cursor:pointer;box-shadow:0 24px 50px -34px rgba(7,31,63,.7)}
+.vid video{width:100%;height:100%;object-fit:cover;display:block}
+.vid::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,rgba(7,31,63,.85),transparent 45%);pointer-events:none;transition:opacity .3s}
+.vid figcaption{position:absolute;z-index:1;left:14px;right:14px;bottom:12px;color:#fff;font:600 15px/1.25 Lexend,sans-serif;display:flex;gap:10px;align-items:center;transition:opacity .3s}
+.vid figcaption i{flex:none;width:34px;height:34px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center}
+.vid figcaption i::before{content:"";border-left:11px solid var(--blue);border-top:7px solid transparent;border-bottom:7px solid transparent;margin-left:3px}
+.vid figcaption small{display:block;font:400 12.5px "Source Sans 3",sans-serif;color:#cfe0f3}
+.vid.playing::after,.vid.playing figcaption{opacity:0;pointer-events:none}
+@media(max-width:960px){.vids{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.vids{gap:10px}.vid{border-radius:16px}.vid figcaption{left:10px;right:10px;bottom:10px;font-size:13.5px;gap:8px}.vid figcaption i{width:28px;height:28px}.vid figcaption small{display:none}}
 /* reviews */
 .reviews{background:var(--soft);overflow:hidden}
 .rev-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px 40px;margin-bottom:34px}
@@ -292,8 +266,8 @@ section[id],footer[id]{scroll-margin-top:76px}
     <nav id="nav">
       <a href="#sobre">A empresa</a>
       <a href="#servicos">Serviços</a>
-      <a href="#frota">Frota</a>
-      <a href="#estrutura">Estrutura</a>
+      <a href="#trabalhos">Trabalhos</a>
+      <a href="#estrutura">Fotos</a>
       <a href="#avaliacoes">Avaliações</a>
       <a href="#contato">Contato</a>
     </nav>
@@ -422,34 +396,17 @@ section[id],footer[id]{scroll-margin-top:76px}
     </div>
   </section>
 
-  <section class="band trucks" id="frota">
+  <section class="band works" id="trabalhos">
     <div class="wrap">
-      <div class="tr-head">
-        <div>
-          <h2 class="rv">Conheça nossa <span class="grad-text">frota</span></h2>
-          <p class="rv">Escolha um caminhão, mexa a foto e toque nos pontos para ver cada parte de perto.</p>
-        </div>
-        <div class="tabs rv" role="tablist">
-          <button class="tab on" data-t="perf" role="tab">Perfuratriz</button>
-          <button class="tab" data-t="comp" role="tab">Compressor</button>
-          <button class="tab" data-t="munck" role="tab">Munck</button>
-        </div>
+      <div class="fleet-head">
+        <h2 class="rv">Nossos poços <span class="grad-text">em ação</span></h2>
+        <p class="rv">Vídeos curtos das nossas obras. Toque num vídeo para assistir com som.</p>
       </div>
-      <div class="tr-grid">
-        <div class="stage rv" id="stage">
-          <div class="tilt" id="tilt"><div class="ph" id="ph"><img id="phImg" src="img/tr-perf.jpg" alt="Caminhão de perfuração da Limpoços"><div id="hs"></div></div></div>
-          <span class="hint" id="hint"><svg viewBox="0 0 24 24"><path d="M8 12H3m0 0 3-3m-3 3 3 3M16 12h5m0 0-3-3m3 3-3 3"/></svg>Mexa o mouse, arraste e toque nos pontos</span>
-          <button class="reset" id="reset">Ver caminhão inteiro</button>
-          <div class="tip" id="tip"></div>
-        </div>
-        <div class="panel rv">
-          <div class="pb">
-            <small>Foto real da frota</small>
-            <h3 id="tname">Caminhão de perfuração</h3>
-            <ul class="plist" id="plist"></ul>
-            <div class="pinfo"><b id="plabel"></b><p id="ptext"></p></div>
-          </div>
-        </div>
+      <div class="vids">
+        <figure class="vid rv"><video src="img/vd-perfuracao.mp4" poster="img/vd-perfuracao.jpg" muted loop playsinline preload="none"></video><figcaption><i></i><span>Perfuração<small>Broca trabalhando na obra</small></span></figcaption></figure>
+        <figure class="vid rv"><video src="img/vd-jorro.mp4" poster="img/vd-jorro.jpg" muted loop playsinline preload="none"></video><figcaption><i></i><span>Poço jorrando<small>Teste de vazão</small></span></figcaption></figure>
+        <figure class="vid rv"><video src="img/vd-equipe.mp4" poster="img/vd-equipe.jpg" muted loop playsinline preload="none"></video><figcaption><i></i><span>Equipe em campo<small>Instalação no poço</small></span></figcaption></figure>
+        <figure class="vid rv"><video src="img/vd-noite.mp4" poster="img/vd-noite.jpg" muted loop playsinline preload="none"></video><figcaption><i></i><span>Água saindo forte<small>Teste à noite</small></span></figcaption></figure>
       </div>
     </div>
   </section>
@@ -457,15 +414,12 @@ section[id],footer[id]{scroll-margin-top:76px}
   <section class="band fleet" id="estrutura">
     <div class="wrap">
       <div class="fleet-head">
-        <h2 class="rv">Estrutura própria para cada <span class="grad-text">tipo de obra</span></h2>
-        <p class="rv">Caminhões, perfuratrizes e compressores da empresa. Toque numa foto para ampliar.</p>
+        <h2 class="rv">Poços prontos e <span class="grad-text">bem acabados</span></h2>
+        <p class="rv">Do furo ao cavalete com hidrômetro e cercado. Toque numa foto para ampliar.</p>
       </div>
       <div class="gal" id="gal">
-        <button class="ga rv" data-c="Caminhão com compressor de perfuração"><img src="img/l1418.jpg" alt="Caminhão Mercedes 1418 da Limpoços com compressor"><span>Caminhão com compressor</span></button>
-        <button class="gb rv" data-c="Compressores de perfuração"><img src="img/compressores.jpg" alt="Compressores de perfuração no galpão" style="object-position:50% 40%"><span>Compressores</span></button>
-        <button class="rv" data-c="Perfuratriz pronta para a obra"><img src="img/perfuratriz.jpg" alt="Caminhão com torre de perfuração"><span>Perfuratriz</span></button>
-        <button class="rv" data-c="VW Constellation com munck"><img src="img/munck.jpg" alt="Caminhão VW Constellation com munck" style="object-position:30% 60%"><span>Caminhão munck</span></button>
-        <button class="gb rv" data-c="Compressor Atlas Copco"><img src="img/atlas.jpg" alt="Compressor Atlas Copco"><span>Atlas Copco</span></button>
+        <button class="ga rv" data-c="Poço pronto, com cavalete, hidrômetro e cercado"><img src="img/poco-pronto.jpg" alt="Poço artesiano pronto, com cavalete, hidrômetro e cerca" style="object-position:50% 62%"><span>Poço entregue</span></button>
+        <button class="gb rv" data-c="Cavalete com hidrômetro e registro na saída do poço"><img src="img/poco-cabecote.jpg" alt="Cavalete do poço com hidrômetro e registro"><span>Cavalete e hidrômetro</span></button>
         <button class="gb rv" data-c="Obra em andamento"><img src="img/obra.jpg" alt="Obra de perfuração entre eucaliptos" style="object-position:50% 70%"><span>Obra em andamento</span></button>
       </div>
     </div>
@@ -612,71 +566,14 @@ section[id],footer[id]{scroll-margin-top:76px}
   wio.observe($('.well'));
   if(reduce)$('#water').style.transform='translateY(0)';
 
-  // trucks
-  const T={
-    perf:{name:'Caminhão de perfuração',img:'img/tr-perf.jpg',parts:[
-      {id:'torre',label:'Torre de perfuração',text:'Na estrada ela viaja deitada, como na foto. No local do poço é levantada e guia as hastes retas para dentro da terra.',x:.40,y:.52},
-      {id:'tanque',label:'Tanque de água',text:'Leva a água usada durante a perfuração e na limpeza do furo.',x:.56,y:.68},
-      {id:'conjunto',label:'Conjunto de perfuração',text:'Motor, bombas e comandos que levantam a torre e fazem a broca girar e descer.',x:.85,y:.6},
-      {id:'eixos',label:'Eixo duplo traseiro',text:'Dois eixos atrás para carregar com segurança o peso do equipamento.',x:.84,y:.83},
-      {id:'cabine',label:'Cabine',text:'Leva a equipe técnica até a obra, na cidade ou no campo.',x:.22,y:.68}]},
-    comp:{name:'Mercedes-Benz 1418 com compressor',img:'img/tr-comp.jpg',parts:[
-      {id:'compressor',label:'Compressor de ar',text:'Gera o ar comprimido que movimenta o martelo de perfuração e expulsa os fragmentos de rocha do furo.',x:.2,y:.36},
-      {id:'grade',label:'Carroceria com grade',text:'Plataforma reforçada com grade de proteção para levar o compressor, que é pesado, até a obra.',x:.33,y:.62},
-      {id:'contato',label:'Identificação da Limpoços',text:'Logo e telefones da empresa na porta: quem vê o caminhão na rua já sabe como chamar.',x:.56,y:.8},
-      {id:'cabine',label:'Cabine 1418',text:'Caminhão Mercedes-Benz 1418, que leva o compressor e a equipe até o local do poço.',x:.72,y:.36}]},
-    munck:{name:'VW Constellation com munck',img:'img/tr-munck.jpg',parts:[
-      {id:'munck',label:'Guindaste munck',text:'Braço hidráulico que levanta e desce bombas, tubos e cargas pesadas com segurança.',x:.62,y:.12},
-      {id:'cabine',label:'Cabine Constellation',text:'Caminhão VW Constellation, usado para levar o munck e materiais até a obra.',x:.26,y:.42},
-      {id:'carroceria',label:'Carroceria',text:'Espaço de carga para tubos, bombas e peças da instalação e da manutenção.',x:.94,y:.7}]}
-  };
-  const stage=$('#stage'),tilt=$('#tilt'),ph=$('#ph'),img=$('#phImg'),hs=$('#hs'),tip=$('#tip'),resetB=$('#reset'),hint=$('#hint');
-  let cur='perf',busy=false;
-  const BASE=1.14,ZOOM=2.1;
-  const st={s:BASE,fx:.5,fy:.5},tg={s:BASE,fx:.5,fy:.5},tl={x:0,y:0},tlt={x:0,y:0};
-  let mode='free';
-  const sel=id=>{const p=T[cur].parts.find(q=>q.id===id);if(!p)return;
-    $('#plabel').textContent=p.label;$('#ptext').textContent=p.text;
-    $$('#plist button').forEach(b=>b.classList.toggle('on',b.dataset.p===id));
-    $$('#hs .hsp').forEach(b=>b.classList.toggle('on',b.dataset.p===id));};
-  const focus=id=>{const p=T[cur].parts.find(q=>q.id===id);if(!p)return;sel(id);mode='zoom';tg.s=ZOOM;tg.fx=p.x;tg.fy=p.y;resetB.classList.add('on');hint.style.opacity=0};
-  const unzoom=()=>{mode='free';tg.s=BASE;tg.fx=.5;tg.fy=.5;resetB.classList.remove('on')};
-  const render=t=>{cur=t;const d=T[t];img.src=d.img;img.alt=d.name+' da Limpoços';
-    hs.innerHTML=d.parts.map((p,i)=>`<button class="hsp" data-p="${p.id}" style="left:${p.x*100}%;top:${p.y*100}%" aria-label="${p.label}">${i+1}</button>`).join('');
-    $('#plist').innerHTML=d.parts.map((p,i)=>`<li><button data-p="${p.id}"><i>${i+1}</i>${p.label}</button></li>`).join('');
-    $$('#plist button').forEach(b=>b.onclick=()=>focus(b.dataset.p));
-    $('#tname').textContent=d.name;
-    $$('.tab').forEach(b=>b.classList.toggle('on',b.dataset.t===t));
-    sel(d.parts[0].id);};
-  if(matchMedia('(hover: none)').matches)hint.lastChild.textContent='Arraste e toque nos pontos';
-  render('perf');
-  $$('.tab').forEach(b=>b.onclick=()=>{if(b.dataset.t===cur||busy)return;busy=true;tilt.classList.add('out');
-    setTimeout(()=>{render(b.dataset.t);unzoom();Object.assign(st,{s:BASE*1.25,fx:.5,fy:.5});img.decode?.().catch(()=>{}).finally(()=>{tilt.classList.remove('out');busy=false})},450)});
-  resetB.onclick=e=>{e.stopPropagation();unzoom()};
-  // frame loop
-  const clamp=(v,a,b)=>Math.max(a,Math.min(b,v));
-  const frame=()=>{const W=stage.clientWidth,H=stage.clientHeight;const k=reduce?1:.12;
-    st.s+=(tg.s-st.s)*k;st.fx+=(tg.fx-st.fx)*k;st.fy+=(tg.fy-st.fy)*k;tl.x+=(tlt.x-tl.x)*.1;tl.y+=(tlt.y-tl.y)*.1;
-    const tx=clamp(W/2-st.fx*W*st.s,W-W*st.s,0),ty=clamp(H/2-st.fy*H*st.s,H-H*st.s,0);
-    ph.style.transform=`translate(${tx}px,${ty}px) scale(${st.s})`;ph.style.setProperty('--k',(1/st.s).toFixed(3));
-    tilt.style.transform=`rotateY(${tl.x}deg) rotateX(${tl.y}deg) scale(1.02)`;
-    requestAnimationFrame(frame)};
-  requestAnimationFrame(frame);
-  // pointer: parallax, drag, click
-  let down=false,lx=0,ly=0,moved=0;
-  stage.addEventListener('pointermove',e=>{const r=stage.getBoundingClientRect();const mx=(e.clientX-r.left)/r.width,my=(e.clientY-r.top)/r.height;
-    if(down){const dx=e.clientX-lx,dy=e.clientY-ly;lx=e.clientX;ly=e.clientY;moved+=Math.abs(dx)+Math.abs(dy);if(mode==='free')mode='drag';
-      tg.fx=clamp(tg.fx-dx/(r.width*tg.s),0,1);tg.fy=clamp(tg.fy-dy/(r.height*tg.s),0,1);hint.style.opacity=0;tip.classList.remove('on');return}
-    if(e.pointerType==='mouse'&&!reduce){tlt.x=(mx-.5)*7;tlt.y=-(my-.5)*5;if(mode==='free'){tg.fx=.5+(mx-.5)*.7;tg.fy=.5+(my-.5)*.7}}
-    const b=e.target.closest&&e.target.closest('.hsp');
-    if(b){const p=T[cur].parts.find(q=>q.id===b.dataset.p);tip.textContent=p.label;tip.style.left=(e.clientX-r.left)+'px';tip.style.top=(e.clientY-r.top)+'px';tip.classList.add('on')}else tip.classList.remove('on')});
-  stage.addEventListener('pointerleave',()=>{tlt.x=0;tlt.y=0;tip.classList.remove('on');if(mode==='free'){tg.fx=.5;tg.fy=.5}});
-  let downHs=null;
-  stage.addEventListener('pointerdown',e=>{if(e.target.closest('.reset'))return;down=true;moved=0;downHs=e.target.closest('.hsp');lx=e.clientX;ly=e.clientY;stage.classList.add('grab');stage.setPointerCapture(e.pointerId)});
-  const up=e=>{if(!down)return;down=false;stage.classList.remove('grab');
-    if(moved<8){const b=downHs;if(b)focus(b.dataset.p);else if(mode==='zoom')unzoom()}
-    else if(mode==='drag')mode='held';};
-  stage.addEventListener('pointerup',up);stage.addEventListener('pointercancel',up);
+  // vídeos dos trabalhos: tocam sem som quando aparecem; toque liga o som
+  const vids=[...document.querySelectorAll('.vid')];
+  const vio=new IntersectionObserver(es=>es.forEach(e=>{const f=e.target,v=f.querySelector('video');if(f.classList.contains('playing'))return;
+    if(e.isIntersecting&&!reduce){v.preload='auto';v.play().catch(()=>{})}else v.pause()}),{threshold:.45});
+  vids.forEach(f=>{vio.observe(f);const v=f.querySelector('video');
+    f.addEventListener('click',()=>{if(f.classList.contains('playing'))return;
+      vids.forEach(o=>{if(o!==f&&o.classList.contains('playing')){const ov=o.querySelector('video');ov.muted=true;ov.controls=false;o.classList.remove('playing')}});
+      f.classList.add('playing');v.muted=false;v.controls=true;v.currentTime=0;v.play().catch(()=>{})})});
 
   // hero video
   const vc=$('#vcard'),small=vc.querySelector('video');
