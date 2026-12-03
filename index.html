@@ -55,7 +55,7 @@ header .btn{padding:10px 18px;font-size:15px}
 .fall{position:absolute;z-index:3;inset:0;width:100%;height:100%;pointer-events:none;display:block}
 /* hero */
 .hero{position:relative;min-height:min(100svh,900px);display:grid;align-items:end;color:#fff;overflow:hidden;background:var(--deep)}
-.hero-img{position:absolute;inset:-6% 0 0 0;background:url(img/sede.jpg) 62% 60%/cover no-repeat;transform:scale(1.08);animation:kb 18s ease-out forwards;will-change:transform}
+.hero-img{position:absolute;inset:-3% 0 0 0;background:url(img/sede.jpg) 62% 55%/cover no-repeat;transform:scale(1.03);animation:kb 18s ease-out forwards;will-change:transform}
 @keyframes kb{to{transform:scale(1)}}
 .hero::before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(7,31,63,.96) 0%,rgba(12,44,85,.86) 38%,rgba(27,92,174,.35) 70%,rgba(35,163,198,.1) 100%),linear-gradient(0deg,rgba(7,31,63,.85) 0%,transparent 45%)}
 .hero .inner{position:relative;z-index:2;padding:140px max(5vw,16px) clamp(110px,12vw,170px);width:100%}
@@ -403,10 +403,10 @@ section[id],footer[id]{scroll-margin-top:76px}
         <p class="rv">Vídeos curtos das nossas obras. Toque num vídeo para assistir com som.</p>
       </div>
       <div class="vids">
+        <figure class="vid rv"><video src="img/vd-vazao.mp4" poster="img/vd-vazao.jpg" muted loop playsinline preload="none"></video><figcaption><i></i><span>Teste de vazão<small>Água saindo com força do poço</small></span></figcaption></figure>
         <figure class="vid rv"><video src="img/vd-perfuracao.mp4" poster="img/vd-perfuracao.jpg" muted loop playsinline preload="none"></video><figcaption><i></i><span>Perfuração<small>Broca trabalhando na obra</small></span></figcaption></figure>
-        <figure class="vid rv"><video src="img/vd-jorro.mp4" poster="img/vd-jorro.jpg" muted loop playsinline preload="none"></video><figcaption><i></i><span>Poço jorrando<small>Teste de vazão</small></span></figcaption></figure>
+        <figure class="vid rv"><video src="img/vd-jorro.mp4" poster="img/vd-jorro.jpg" muted loop playsinline preload="none"></video><figcaption><i></i><span>Poço jorrando<small>Água brotando na obra</small></span></figcaption></figure>
         <figure class="vid rv"><video src="img/vd-equipe.mp4" poster="img/vd-equipe.jpg" muted loop playsinline preload="none"></video><figcaption><i></i><span>Equipe em campo<small>Instalação no poço</small></span></figcaption></figure>
-        <figure class="vid rv"><video src="img/vd-noite.mp4" poster="img/vd-noite.jpg" muted loop playsinline preload="none"></video><figcaption><i></i><span>Água saindo forte<small>Teste à noite</small></span></figcaption></figure>
       </div>
     </div>
   </section>
